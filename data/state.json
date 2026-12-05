@@ -1,16 +1,16 @@
 {
  "fonte": {
   "arquivo": "liquidos.zip",
-  "sha256": "e7254999d515558adb912138b9224a70529f454625116cbe47d126fda9bc4f47",
-  "bytes": 21339214,
+  "sha256": "92a11016f50a1b6707b60af43266a6b8af1739cdf1edc3f497d74031efc3692a",
+  "bytes": 21983705,
   "etag": null,
   "last_modified": null
  },
- "atualizado_em": "2026-11-06T14:18:20-03:00",
- "ultimo_periodo": "2026-09",
- "linhas_fonte": 965332,
+ "atualizado_em": "2026-12-05T13:38:47-03:00",
+ "ultimo_periodo": "2026-10",
+ "linhas_fonte": 977432,
  "linhas_invalidas": 0,
- "estornos": 407,
+ "estornos": 415,
  "meses": {
   "2017-01": {
    "hash": "9a46870d52ccb88cacaba4607ba1699dddb9923f7a6be152e3a004be77e83167",
@@ -601,118 +601,124 @@
    "agentes": 164
   },
   "2025-03": {
-   "hash": "01b9bff62166272619dfa98e199dd6b045bd7d9cb492c12f9493d3144f932076",
-   "linhas": 11527,
+   "hash": "cb38142bbf2d68f9f7fc04f9c0440209572906a6daab93e2bfbf4288c8cbd4ae",
+   "linhas": 11528,
    "volume_m3": 11267090.083,
    "agentes": 157
   },
   "2025-04": {
-   "hash": "246ef36b04e26947a3049910615a639746fb3f58aa922faa19768dbfafb7ca8c",
-   "linhas": 11599,
+   "hash": "91f7a23c85a0e67af9b2fd8c923d59da7f7e00de805d57f9be5408eba80f1d95",
+   "linhas": 11600,
    "volume_m3": 11201396.113,
    "agentes": 158
   },
   "2025-05": {
-   "hash": "0f9c53e7e442b10cb2714bf71fdf1ba28cf9332bf97af54e7f1e467876530b36",
-   "linhas": 11611,
-   "volume_m3": 11564248.63,
+   "hash": "40e72f7b27c1b8480d99d963532320584cc1edc339071aea8733ab7a978bf0c2",
+   "linhas": 11601,
+   "volume_m3": 11537485.43,
    "agentes": 159
   },
   "2025-06": {
-   "hash": "3c36f081b8e4b5fed56e48d9ab09ae90a2867b8f79744d6efac64ab1a31a018e",
-   "linhas": 11762,
-   "volume_m3": 11083181.456,
+   "hash": "69cd68cd3a7c5aaafef359a971d8a7b49068e05be7065ed7aee8645e14c3e2f3",
+   "linhas": 11760,
+   "volume_m3": 11083116.456,
    "agentes": 161
   },
   "2025-07": {
-   "hash": "86ee86b3a73e8b3d56386b899e2a006ef65159a63b243c9f67eb66bf35ec620e",
-   "linhas": 11855,
+   "hash": "f2989f96a2ef5300acfca710b3c37b4cfb833d800a25583672c43e03662ad8a8",
+   "linhas": 11856,
    "volume_m3": 12085072.051,
    "agentes": 157
   },
   "2025-08": {
-   "hash": "465e95e912d8c021620ef801388343776cb02346f336a4aa17aaafb42111d247",
-   "linhas": 11483,
+   "hash": "d2f1cd3a0020c0ef75c99cca1b069e98f1da4a7a2be1150c08e8872f20af3c31",
+   "linhas": 11484,
    "volume_m3": 11690569.763,
    "agentes": 156
   },
   "2025-09": {
-   "hash": "d46961888e60dc724b49ccc0fa3caf3c2a6df2904ac81ad3a2d0259e4d88559b",
+   "hash": "dd02b56076cde3b24720598549be77710d01a756d1b5152b91151e6dabdf3c70",
    "linhas": 11441,
    "volume_m3": 12033020.441,
    "agentes": 152
   },
   "2025-10": {
-   "hash": "ffaeeb61999fae552352d08ea86ce96404c67c59dbefcc096d1812de74a88313",
-   "linhas": 11684,
+   "hash": "ee56dd9304ae8c5a6dca6864ac4c10bf1130c00323cdf8d65ab9edc564b970bc",
+   "linhas": 11685,
    "volume_m3": 12516048.701,
    "agentes": 157
   },
   "2025-11": {
-   "hash": "5ce5e6bd1e79e1e4647e1a396b73370fb12e3672c541872ef791d13fd42652e5",
-   "linhas": 11400,
+   "hash": "00a7ec87e20e634dac1e06b14591bee6084c128269f087a52023f236a9277141",
+   "linhas": 11401,
    "volume_m3": 11246657.909,
    "agentes": 158
   },
   "2025-12": {
-   "hash": "62554616777ee373ce5d74f482198e855d5223c3e61d10b99d7e406496f9a8b5",
-   "linhas": 11465,
+   "hash": "e6f8436013193975ba0b3001338d52ded1d2ebd75f9cc9732e83151ef612c536",
+   "linhas": 11466,
    "volume_m3": 12115231.596,
    "agentes": 153
   },
   "2026-01": {
-   "hash": "13252d5de29b3f34a3bb50dcdcff645e390b6fb6c4acb937110870198cfb12ab",
-   "linhas": 11605,
+   "hash": "669bde605988012a8cb7d5c9962a93d2ed2e4129ce7526b1b95a1b48c8f604d9",
+   "linhas": 11606,
    "volume_m3": 10851096.325,
    "agentes": 153
   },
   "2026-02": {
-   "hash": "d6bbd24e29fe3095877425118fde96639b5d3f4ce275e25a8421d098be5ce802",
-   "linhas": 11468,
-   "volume_m3": 10679443.274,
+   "hash": "983e629fe41654bdf853b2d185e7c06c1b4c7e877300863004a64a558e7d2b17",
+   "linhas": 11467,
+   "volume_m3": 10679220.274,
    "agentes": 155
   },
   "2026-03": {
-   "hash": "b72340a5dc75f93ef3005071b25363dc0f17657b88e309ad5864daf610c16368",
-   "linhas": 12212,
-   "volume_m3": 12356757.513,
+   "hash": "712e6ac6875b9b3991d282e8a667974e13bc605b2630a0f1df28f65a2235cfe4",
+   "linhas": 12209,
+   "volume_m3": 12355852.213,
    "agentes": 147
   },
   "2026-04": {
-   "hash": "d63c08c5df34a2e8535b989293758351351da86fa063e734398e713edf1f1022",
-   "linhas": 11816,
-   "volume_m3": 11508581.491,
+   "hash": "b64d60d6ce3e3a95b152f5585067976586b530a031872ebfd0487a07cc7f8a54",
+   "linhas": 11814,
+   "volume_m3": 11506961.991,
    "agentes": 143
   },
   "2026-05": {
-   "hash": "53a7bad7257cb28fc3783135471a36327bf70b9456b41650b4e77b90b1cb9112",
-   "linhas": 11739,
-   "volume_m3": 11401747.274,
+   "hash": "a84c572b5c861c98133c8ade88cf68579b4bc1e663e4d503302a8c94e9dfba95",
+   "linhas": 11736,
+   "volume_m3": 11399676.774,
    "agentes": 148
   },
   "2026-06": {
-   "hash": "baf54638f72596c87fb9b618933cff1c5190dcb4fa10d4e0b06dfaebcec09586",
-   "linhas": 11747,
-   "volume_m3": 11515361.87,
+   "hash": "ccd35f9a51f67aab7cca9b7136cd468c08bde9aaa1c8be8d247c75cdc2fb47b6",
+   "linhas": 11744,
+   "volume_m3": 11512700.87,
    "agentes": 149
   },
   "2026-07": {
-   "hash": "4ff9adfc3bf93ec4bc6f387ae5a33951b415b5f8ff3645c90b7ced2253e3dbca",
-   "linhas": 12233,
-   "volume_m3": 12364578.754,
+   "hash": "d4d84e480096309f087813730b44a563125c6e8f62ed54c3b2a25dacb2cda78a",
+   "linhas": 12230,
+   "volume_m3": 12361244.754,
    "agentes": 145
   },
   "2026-08": {
-   "hash": "f64c079de1d785ce0e1219d57311e72e336b9d193cc2353c43ba0da01212c37d",
-   "linhas": 12351,
-   "volume_m3": 12184486.491,
+   "hash": "05a093b4884a4c566a80040bde381df6cf1271e55f9e1ea577edf4eecafbbbbe",
+   "linhas": 12348,
+   "volume_m3": 12181403.991,
    "agentes": 144
   },
   "2026-09": {
-   "hash": "4a37f9a59e06a9365ce9bb042a7469b678fd929b6cdbca504705b296f0ed3543",
-   "linhas": 12353,
-   "volume_m3": 12076150.299,
-   "agentes": 143
+   "hash": "e0e8ce188cc3bf612650e1a58882b29b9ebe80b132aa435faac4465927341b83",
+   "linhas": 12360,
+   "volume_m3": 12084585.709,
+   "agentes": 145
+  },
+  "2026-10": {
+   "hash": "fa40d4cfc8f9ea622a4c0d5aea4ec2189176993462b651b5a3868eed8a54cead",
+   "linhas": 12115,
+   "volume_m3": 12793498.819,
+   "agentes": 145
   }
  },
  "parciais": [],
@@ -739,7 +745,7 @@
   "motivo": "mês saiu do liquidos.zip da ANP; mantido do arquivo oficial anterior"
  },
  "conferencia": {
-  "divergencias": 227,
-  "ate": "2026-09"
+  "divergencias": 226,
+  "ate": "2026-10"
  }
 }
